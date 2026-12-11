@@ -16,7 +16,7 @@ The private archive includes file hashes and a source map. This public repositor
 |---|---|
 | Five-round algorithmic and manual challenge | Official IMC Prosperity 4 page and retained competition materials |
 | 18,803 teams | Official IMC page and retained results screen |
-| Team #750 overall, #951 algorithmic, #749 manual, #9 Spain | Retained final leaderboard |
+| Team #750 overall, #951 algorithmic, #749 manual | Retained final leaderboard |
 | Official R1–R4 simulated results | JSON files in the retained official result bundles |
 | 30 audited official data CSVs | Retained round data zips and SHA-256 comparison |
 | Round 5 four-category selection | Retained optimization tables and two candidate implementations |

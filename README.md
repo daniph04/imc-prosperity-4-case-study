@@ -2,7 +2,7 @@
 
 An evidence-backed case study of five rounds of algorithmic trading in IMC Prosperity 4. The work was not simply to produce a trading bot. It was to decide which signals, parameters, and local results were reliable enough to use when spreads, position limits, time horizons, and the official simulator could materially change the outcome.
 
-> **Verified team result:** finalist · **#750 of 18,803 teams worldwide (top 4%)** · **#9 in Spain** · **#951 algorithmic** · **#749 manual**.
+> **Verified team result:** finalist · **#750 of 18,803 teams worldwide (top 4%)** · **#951 algorithmic** · **#749 manual**.
 
 ![Official final leaderboard showing the team result](final-leaderboard-clean.jpg)
 
