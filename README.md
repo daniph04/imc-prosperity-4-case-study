@@ -2,15 +2,15 @@
 
 An evidence-backed case study of five rounds of algorithmic trading in IMC Prosperity 4. The work was not simply to produce a trading bot. It was to decide which signals, parameters, and local results were reliable enough to use when spreads, position limits, time horizons, and the official simulator could materially change the outcome.
 
-> **Verified team result:** finalist · **#750 of 18,803 teams worldwide (top 4%)** · **#951 algorithmic** · **#749 manual**.
+> **Verified result:** finalist · **#750 of 18,803 entries worldwide (top 4%)** · **#951 algorithmic** · **#749 manual** · solo entry as Tomato Cartel (IMC calls every entry a team).
 
-![Official final leaderboard showing the team result](final-leaderboard-clean.jpg)
+![Official final leaderboard showing the Tomato Cartel result](final-leaderboard-clean.jpg)
 
 ## What I did
 
 I worked across strategy research, Python implementation, backtesting, parameter testing, and post-run analysis. My most defensible contribution was building and using the evaluation workflow: replaying candidates on the supplied CSV data, comparing ideas across days, testing whether apparent gains survived market frictions, and reconciling local output with retained official logs.
 
-The code was developed and iterated with substantial assistance from AI coding tools. I set the hypotheses and acceptance criteria, inspected the implementations, ran the tests, investigated failures, and used the evidence to make strategy decisions. Rankings and competition profit figures are team results in a simulated market, not individual or real-money performance.
+The code was developed and iterated with substantial assistance from AI coding tools. I set the hypotheses and acceptance criteria, inspected the implementations, ran the tests, investigated failures, and used the evidence to make strategy decisions. Rankings and competition profit figures come from a simulated market; they are not real-money performance.
 
 ## The five-round progression
 
@@ -56,7 +56,6 @@ The practical lesson was not “find the most complex signal.” It was:
 
 ![Official finals qualification screen](qualified-for-finals.png)
 
-- [Full evidence brief (PDF)](Daniel-Pena-IMC-Prosperity-4-Evidence-Brief.pdf)
 - [Evidence, provenance, and claim limits](docs/EVIDENCE-AND-LIMITS.md)
 - [Round-by-round analysis](docs/ROUND-BY-ROUND.md)
 - [Backtest audit](docs/BACKTEST-AUDIT.md)
@@ -71,8 +70,8 @@ IMC's [Prosperity 4 page](https://prosperity.imc.com/) independently confirms th
 - Parameter search, sensitivity testing, and transaction-cost analysis
 - Options, volatility, order-book, and market-microstructure reasoning
 - Failure analysis and evidence-based scope reduction
-- Clear separation of individual contribution, team result, and AI assistance
+- Clear separation of my own work, the official result, and AI assistance
 
 ## Public boundaries
 
-This repository explains the work without publishing the team's complete submissions, private working archive, or any secret. Round 5 has no retained official result bundle, so no claim depends on reconstructing an upload. Competition profit values are simulated Xirec, not dollars or investment returns.
+This repository explains the work without publishing the complete submissions, private working archive, or any secret. Round 5 has no retained official result bundle, so no claim depends on reconstructing an upload. Competition profit values are simulated Xirec, not dollars or investment returns.
