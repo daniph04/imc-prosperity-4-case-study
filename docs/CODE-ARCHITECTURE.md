@@ -1,6 +1,6 @@
 # Code architecture
 
-This is a structural explanation of the retained code. Complete team submissions remain private.
+This is a structural explanation of the retained code. The complete submissions remain private.
 
 ## Round 1 and Round 2 architecture
 
@@ -30,7 +30,7 @@ target = combine(trend, book_signal, risk_scale)
 orders = move_toward(target, current_position, position_limit)
 ```
 
-This pseudocode describes the executed structure without reproducing team code.
+This pseudocode describes the executed structure without reproducing the submitted code.
 
 ## Round 3 architecture
 

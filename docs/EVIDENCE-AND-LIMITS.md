@@ -15,15 +15,14 @@ The private archive includes file hashes and a source map. This public repositor
 | Claim | Evidence |
 |---|---|
 | Five-round algorithmic and manual challenge | Official IMC Prosperity 4 page and retained competition materials |
-| 18,803 teams | Official IMC page and retained results screen |
-| Team #750 overall, #951 algorithmic, #749 manual | Retained final leaderboard |
+| 18,803 entries (IMC calls them teams) | Official IMC page and retained results screen |
+| Solo entry Tomato Cartel: #750 overall, #951 algorithmic, #749 manual | Retained final leaderboard |
 | Official R1–R4 simulated results | JSON files in the retained official result bundles |
 | 30 audited official data CSVs | Retained round data zips and SHA-256 comparison |
 | Round 5 four-category selection | Retained optimization tables and two candidate implementations |
 
 ## Claims deliberately not made
 
-- individual ownership of the team ranking;
 - real-money returns or investment performance;
 - complete manual authorship of code;
 - official validation of the community backtester;

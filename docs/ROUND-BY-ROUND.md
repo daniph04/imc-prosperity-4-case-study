@@ -1,6 +1,6 @@
 # Round-by-round analysis
 
-This document explains the retained code and result evidence at a level suitable for review without publishing the complete team submissions.
+This document explains the retained code and result evidence at a level suitable for review without publishing the complete submissions.
 
 ## Round 1 — Position targets and forensic replay
 
