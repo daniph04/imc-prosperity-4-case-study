@@ -1,4 +1,10 @@
-# IMC Prosperity 4 — Strategy Evaluation, Backtesting & Failure Analysis
+<a href="docs/ROUND-BY-ROUND.md"><img src="assets/banner.svg" width="100%" alt="IMC Prosperity 4: strategy evaluation, backtesting and failure analysis. Solo entry as Tomato Cartel, 750th of 18,803."></a>
+
+<p align="center">
+  <a href="docs/ROUND-BY-ROUND.md"><img src="assets/btn-rounds.svg" height="36" alt="Round by round"></a>
+  <a href="docs/BACKTEST-AUDIT.md"><img src="assets/btn-audit.svg" height="36" alt="Backtest audit"></a>
+  <a href="https://daniph04.github.io"><img src="assets/btn-dani.svg" height="36" alt="Ask DANI about it"></a>
+</p>
 
 An evidence-backed case study of five rounds of algorithmic trading in IMC Prosperity 4. The work was not simply to produce a trading bot. It was to decide which signals, parameters, and local results were reliable enough to use when spreads, position limits, time horizons, and the official simulator could materially change the outcome.
 
