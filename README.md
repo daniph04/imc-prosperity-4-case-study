@@ -8,15 +8,11 @@
 
 # IMC Prosperity 4
 
-**A global competition where you write code that trades in a simulated market. I finished 750th of 18,803 entries.**
+Five rounds, a simulated market and a program that decides on its own when to buy and sell. I entered on my own, under the name Tomato Cartel, got to the finals and finished **750th of 18,803**.
 
-**The problem.** There are five rounds, and the market changes in each one. You have to write a program that decides on its own when to buy and sell.
+In the last round there were 50 products in ten groups. Trading all of them lost money, so I kept four groups and left six out.
 
-**What I did.** I entered on my own, under the name Tomato Cartel. I wrote and tested my strategies in Python with a lot of help from AI coding tools. I asked the questions, reviewed the code, ran the tests and chose what to use.
-
-**What came out.** I made it to the finals and finished **750th of 18,803 entries (top 4%)**. It's a simulation, so no real money was involved.
-
-**What I learned.** Many ideas stop working once you count the cost of buying and selling. In the last round I tested ten groups of products and left out six, because of the costs or because the results weren't steady from day to day. I also learned that a good result on my computer didn't always happen in the real competition.
+I used AI coding tools a lot. I asked the questions, reviewed the code, ran the tests and chose what to use.
 
 *Want the details? They are below.*
 
